@@ -421,7 +421,7 @@ def build():
       tl.set("#lk3", {{ opacity: 0 }}, 39.75); slam("#lk3", 45.87, -6);
       // E bank app
       tl.to("#la", {{ background: "#FDEDEC", boxShadow: "0 0 0 4px #E0584F", duration: 0.3 }}, 51.7);
-      show("#br2", 47.05); pop("#br2", 53.95, -3);
+      tl.set("#br2", {{ opacity: 0 }}, 47.05); pop("#br2", 53.95, -3);
       // F courts
       show(["#ct1", "#ct2"], 56.55); pop("#ct1", 59.9, 0); pop("#ct2", 61.72, 0);
       // G request
